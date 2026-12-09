@@ -3,8 +3,8 @@
 - Contributors: indieweb, snarfed, dshanske, pfefferle
 - Tags: micropub, publish, indieweb, microformats
 - Requires at least: 4.9.9
-- Tested up to: 7.1
-- Stable tag: 2.5.4
+- Tested up to: 7.2
+- Stable tag: 2.5.5
 - Requires PHP: 7.2
 - License: CC0
 - License URI: http://creativecommons.org/publicdomain/zero/1.0/
@@ -72,6 +72,14 @@ These configuration options can be enabled by adding them to your wp-config.php:
 ## Changelog
 
 Project and support maintained on GitHub at [indieweb/wordpress-micropub](https://github.com/indieweb/wordpress-micropub).
+
+### 2.5.5
+
+* Link URLs in the content of Micropub posts when they are displayed, while the content is stored as the client sent it (#303)
+* Keep the like and repost markup of a post after its content was updated
+* Match categories by name too, so a category whose slug differs from its name is no longer added as a new tag (#239)
+* Fix a fatal error when a media URL could not be downloaded, which now returns an error response to the client (#191)
+* Tested up to WordPress 7.2
 
 ### 2.5.4
 
